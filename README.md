@@ -1,13 +1,13 @@
 # Retail Revenue & Supply Chain Intelligence Dashboard
 
-## 📊 Executive Project Overview
+## Executive Project Overview
 This interactive Power BI dashboard provides a deep-dive diagnostic analysis of a regional retail and wholesale distribution network. Managing **$1.028M in total combined sales** across **290 suppliers** and **29,967 transaction records**, the system bridges the gap between logistical operations and revenue optimization. 
 
 The dashboard identifies core revenue drivers, seasonal purchasing spikes, supplier performance metrics, and channel distribution splits to enable data-driven inventory and procurement decisions.
 
 ---
 
-## 💡 Key Business & Operational Insights
+## Key Business & Operational Insights
 
 ### 1. Wholesale Dominance (Channel Split)
 * **Warehouse Sales:** Accounts for **80.14% ($824.28K)** of the total revenue matrix.
@@ -24,7 +24,7 @@ The dashboard identifies core revenue drivers, seasonal purchasing spikes, suppl
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 * **Analytics Platform:** Microsoft Power BI Desktop
 * **Data Modeling:** Star Schema architecture with distinct Fact and Dimension tables.
 * **DAX Formulas:** Implemented custom Time-Intelligence functions for Month-over-Month (MoM) growth calculations and rolling averages.
@@ -32,21 +32,24 @@ The dashboard identifies core revenue drivers, seasonal purchasing spikes, suppl
 
 ---
 
-## 📂 Dashboard Architecture & Views
+## Dashboard Architecture & Views
 
 ### 1. Monthly Sales Trends & Seasonality Page
 * High-level KPIs tracking Total Combined Revenue, Active Suppliers, and Item Count.
 * Interactive time-series charts displaying Sales Volume vs. MoM Growth percentage.
 * Dual-axis distribution tracking channel breakdowns (Retail vs. Warehouse).
 
-![Monthly Sales Trends & Seasonality](Retail-Revenue-Supply-Chain-Intelligence-Dashboard(Monthly Sales and Seasonality).PNG)
+<img width="880" height="503" alt="Retail-Revenue-Supply-Chain-Intelligence-Dashboard(Monthly Sales and Seasonality)" src="https://github.com/user-attachments/assets/29fec122-bdcc-4ca6-91e8-737d9e9aff49" />
+
 
 ### 2. Supplier & Category Performance Page
 * Granular breakdown of supplier margins and average retail sales trends.
 * Dynamic matrices detailing monthly peak sales windows by supplier to track supply chain seasonality.
 * Matrix filtering across product segments (Beer, Wine, Liquor, Non-Alcoholic).
+* 
+<img width="888" height="518" alt="Retail-Revenue-Supply-Chain-Intelligence-Dashboard(Supplier and Category Performance)" src="https://github.com/user-attachments/assets/596c27fd-b57b-46b9-b504-f811ea7dc3f6" />
 
-![Supplier & Category Performance](Retail-Revenue-Supply-Chain-Intelligence-Dashboard(Supplier and Category Performance).PNG)
+
 
 ---
 
